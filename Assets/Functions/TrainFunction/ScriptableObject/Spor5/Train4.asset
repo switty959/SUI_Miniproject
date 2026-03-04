@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c380a21140fbea146aa5d13726950b0a, type: 3}
+  m_Name: Train4
+  m_EditorClassIdentifier: 
+  trainID: 4
+  track: 5
+  trainName: Frederikssund
+  trainLineSprite: {fileID: 21300000, guid: 780673fb593b56f4e82e2951aac6d1ba, type: 3}
+  trainPrefab: {fileID: 2919794769352608387, guid: aefe2cb15ec016a488c722de5ee0b0e9,
+    type: 3}
+  spawnPosition: {x: 255, y: -7.112985, z: 3.034}
+  stations:
+  - Klampenborg
+  - Ordrup
+  - Charlottenlund
+  - Hellerup
+  - "Svanem\xF8llen"
+  - Nordhavn
+  - "\xD8sterport"
+  - "N\xF8rreport"
+  - Vesterport
+  - "K\xF8benhavn H"
+  - "Dybb\xF8lsbro"
+  - Carlsberg
+  - Valby
+  - Langgade
+  - Peter Bangs Vej
+  - Flintholm
+  - "Vanl\xF8se"
+  - Jyllingevej
+  - Islev
+  - Husum
+  - Herlev
+  - Skovlunde
+  - Malmparken
+  - Ballerup
+  - "M\xE5l\xF8v"
+  - Kildedal
+  - "Veks\xF8"
+  - "Stenl\xF8se"
+  - Egedal
+  - 'Frederikssund '
+  - Vinge
+  - 'Frederikssund '
+  boardingDestination: {fileID: 191280005993787841, guid: bcf9a63c718541c488b610997bcb0164,
+    type: 3}
+  departingDestination: {fileID: 2942973916761887805, guid: 0e8af943e6933e244a75edca15bc87f4,
+    type: 3}
+  destinations:
+  - {fileID: 6976833210380592801, guid: c329d4a40d3a41a4b95b8cdd41f03fdf, type: 3}
+  - {fileID: 5380005488237201936, guid: 3f69ef9323deb4f43a3c2ddef67e7134, type: 3}
+  - {fileID: 6170282229699204337, guid: 13f6f3abf7ca7404b9a5ba4773fc0926, type: 3}
+  - {fileID: 8032716284209688342, guid: 3b527e03cd352814bbd1ba3b0dcde3b4, type: 3}
+  - {fileID: 4613134834756481760, guid: 1c59f1e035c4c244caa7fdb1d361064d, type: 3}
+  - {fileID: 3284804184935454908, guid: 1c68d535ac152c84a9f8ea3c7d0dccd0, type: 3}
+  - {fileID: 2792643144668320841, guid: 1a0cb59a7eaf4a842849d8ec37c9007a, type: 3}

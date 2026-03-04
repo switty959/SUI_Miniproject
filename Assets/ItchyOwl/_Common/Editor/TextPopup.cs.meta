@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 4b546a132fc106242bce6e29d2eb3f88
+timeCreated: 1517558976
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 114351
+  packageName: Ragdoll Copier
+  packageVersion: 1.1
+  assetPath: Assets/ItchyOwl/_Common/Editor/TextPopup.cs
+  uploadId: 290199

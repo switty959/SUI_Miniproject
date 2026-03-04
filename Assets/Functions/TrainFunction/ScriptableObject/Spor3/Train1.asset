@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c380a21140fbea146aa5d13726950b0a, type: 3}
+  m_Name: Train1
+  m_EditorClassIdentifier: 
+  trainID: 1
+  track: 3
+  trainName: "\xD8sterport"
+  trainLineSprite: {fileID: 21300000, guid: dd69dd19ddf2ac84ba66c84fcd2646c1, type: 3}
+  trainPrefab: {fileID: 2919794769352608387, guid: aefe2cb15ec016a488c722de5ee0b0e9,
+    type: 3}
+  spawnPosition: {x: -300, y: -7.112, z: -16.028}
+  stations:
+  - Ballerup
+  - Malmparken
+  - Skovlunde
+  - Herlev
+  - Husum
+  - Islev
+  - Jyllingevej
+  - "Vanl\xF8se"
+  - Flintholm
+  - Peter Bangs Vej
+  - Langgade
+  - Valby
+  - Carlsberg
+  - "Dybb\xF8lsbro"
+  - "K\xF8benhavn H"
+  - Vesterport
+  - "N\xF8rreport"
+  - "\xD8sterport"
+  boardingDestination: {fileID: 7251177582388005855, guid: 549c28fe341f075489657dfa80f8fd3b,
+    type: 3}
+  departingDestination: {fileID: 2836287522099167934, guid: 5db72be9998122f449e95e6c27397291,
+    type: 3}
+  destinations:
+  - {fileID: 7685063977304958599, guid: ec0cf7ee6f005b84b88e2e50fba544c2, type: 3}
+  - {fileID: 5980824825171481932, guid: 7f83d378619f1fa4b90144297eb40c5e, type: 3}
+  - {fileID: 1502272895175339236, guid: d0b4d684e93d62f44afcdaae575961ef, type: 3}
+  - {fileID: 731897108922593134, guid: 56297b828e8489248b8680718ba91e38, type: 3}
+  - {fileID: 5253050500479764169, guid: 642c8af6156101e459b9d96979f48e67, type: 3}
+  - {fileID: 4225913639675026446, guid: ea7b69f41ed53e04293518e7ad63c4fa, type: 3}
+  - {fileID: 2898084862688599599, guid: 58cd5b4f5653f264e87e4cd7e3fdb3c3, type: 3}

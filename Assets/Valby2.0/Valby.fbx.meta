@@ -1,0 +1,437 @@
+fileFormatVersion: 2
+guid: e198c8e1a7ed47f4699e5875e3671a8f
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Avisogblade
+    second: {fileID: 2100000, guid: ee2947dff7e04ec46acc666501526cac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "BilletAutomatr\xF8d"
+    second: {fileID: 2100000, guid: 1db65c63592dbd940834b0f743b215d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BlackMetal
+    second: {fileID: 2100000, guid: 70e3cab68bfed6a4cad5da3d5b5df6af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Blueish
+    second: {fileID: 2100000, guid: 8df0f431ccc144941a42cea9cc927ab7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: BottomTiles
+    second: {fileID: 2100000, guid: b8f86246a8661af4c85c9a01ea116eff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Bricks.001
+    second: {fileID: 2100000, guid: e7b9685035c14a74491a53d2bf8d1a18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CoffeeBeans
+    second: {fileID: 2100000, guid: fa78442880d55a74db861769633f7096, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CoffeeBeans2
+    second: {fileID: 2100000, guid: 360e43fcf4768a244a849ee3c76bbfb7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: CoffeeSign
+    second: {fileID: 2100000, guid: dc548f1c8d503184da5c6c14092d9102, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Concrete
+    second: {fileID: 2100000, guid: 745161aece9d28341a0592d00290d778, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DSB_company_logo_svg
+    second: {fileID: 2100000, guid: 8c5a5373fcba8ae48b1ca0ea3466700b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: DSB_company_logo_svg_1
+    second: {fileID: 2100000, guid: af7f762926e4bd946acc59a201a98215, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: FoyerTile
+    second: {fileID: 2100000, guid: a54ca3c3737b2b64ca05c0480c7087d3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Glass
+    second: {fileID: 2100000, guid: 1b9b4e00879ce40928cf1849b99e50b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Greenish
+    second: {fileID: 2100000, guid: ffb732365c67255498c73b5331ec00ef, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: HjerteStarter_skilt
+    second: {fileID: 2100000, guid: 4f33f59a705144948a02ba0b86fb8eee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: IndgangWall
+    second: {fileID: 2100000, guid: f1b17d8089da25c459cede271c16f6fc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: JoeGlass
+    second: {fileID: 2100000, guid: 5b257364df71ac343bfb4072616c2671, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Joe_Juice
+    second: {fileID: 2100000, guid: a842ab4e523333d468b0d0e5319d9a81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Kaffemaskiner
+    second: {fileID: 2100000, guid: 154d4b9913f20b14daf4d3e2c6910b63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Large Floor Tiles
+    second: {fileID: 2100000, guid: 032b69d37160ba247ad466bd772cc8cf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Light
+    second: {fileID: 2100000, guid: 20cccedec07504d44b96acde347d757d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Metal
+    second: {fileID: 2100000, guid: 7c3da391b22824d4c808a84ef6af9442, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Plastikbla
+    second: {fileID: 2100000, guid: aa183aea9ad887647b032896ebbdc201, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: PlatformTiles
+    second: {fileID: 2100000, guid: 47016898a8d5c9f4c8b714819e8941ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RESTAFFALD_rgb_72dpi
+    second: {fileID: 2100000, guid: 63bfb55f54915514fae9ad26dcdda0a5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: RedLines
+    second: {fileID: 2100000, guid: 7a27a59689ec19e47b8f4d9af8d0265c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Redish
+    second: {fileID: 2100000, guid: 53b641faf7a4f3a4baf67299a24d8146, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Reflective
+    second: {fileID: 2100000, guid: 6f532f67c24ac7349a09a24a3496090d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Rejsekortautomatsk\xE6rm"
+    second: {fileID: 2100000, guid: 0aa75e3dae3d32441b62a4552f903e95, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Roaster
+    second: {fileID: 2100000, guid: bed70d03e88e1fe4ca10969beac0e874, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Romkugler
+    second: {fileID: 2100000, guid: 1af66ba553bec284895540e64d28aec6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Rusted metal panels
+    second: {fileID: 2100000, guid: 5177382a5931c2d4e92ffb364c80749f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "R\xF8gfriStation"
+    second: {fileID: 2100000, guid: d4d079f08f5b65b40bd6f0b4b5849bad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sk\xE6rmLangBus"
+    second: {fileID: 2100000, guid: 35f1a58add28e124f981c9c27e0440d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Sk\xE6rmLangTog"
+    second: {fileID: 2100000, guid: 60a9b519b51307842a6d0e99898e6e7f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SlushIce1
+    second: {fileID: 2100000, guid: 5c6884449a8033b47842297ec1274915, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SlushIce2
+    second: {fileID: 2100000, guid: a8926a6f717de5d4caf27d1638aeedaf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SporSkilt
+    second: {fileID: 2100000, guid: 8178b493a9b27c045bd5e3e013c9e3a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SporSkilt3_4
+    second: {fileID: 2100000, guid: cc61c15b1772dec4088dae603db9d26d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SporSkilt3_4Omvendt
+    second: {fileID: 2100000, guid: ba0733cc9c8020145aca9aaee53bbcaa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SporSkilt3_4PilNed
+    second: {fileID: 2100000, guid: 3a1e556e1f6e28c4e851cfc6167b7927, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SporSkilt5pilned
+    second: {fileID: 2100000, guid: f5974000fe8bba44492f997d10d65422, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: SporSkiltOpvendt
+    second: {fileID: 2100000, guid: 4fca66c40ff2c0242a5c852386fb34a9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TileGang
+    second: {fileID: 2100000, guid: d6d9564efecacb74ca2883b6e405581e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Tiles 4
+    second: {fileID: 2100000, guid: fedfe384fd6c6e44a82f404188313627, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: TogNatur
+    second: {fileID: 2100000, guid: 4f3973d1c9f8dc740a4c7c241fab6bf0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Toiletpaspor5
+    second: {fileID: 2100000, guid: 3ccc9eb1bb2bc1644b7f66d5961e24ee, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Tr\xE6stammer"
+    second: {fileID: 2100000, guid: 4b3c86d50316caa45b85185003f6e3d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: "Udeafdriftsk\xE6rm"
+    second: {fileID: 2100000, guid: 19c313fcb8a88024b9fa7fb298f81988, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Whiteish
+    second: {fileID: 2100000, guid: bf0108705405202439599ee6074247d1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Wood
+    second: {fileID: 2100000, guid: 70bfbb004094fa241a9faaaf8c01b3b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: YellowIsh
+    second: {fileID: 2100000, guid: ebee18aa834996747b05536309939414, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Yellow_1
+    second: {fileID: 2100000, guid: 07b99243deb71ea45a808332907e466d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Yoghurt
+    second: {fileID: 2100000, guid: 957e18a34cd11794baee7cc26d7601ad, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _125876401_3986710341343609_271012175794287027_n
+    second: {fileID: 2100000, guid: 49bf03ecb711b7345aece0607e6af664, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _125876401_3986710341343609_271012175794287027_n_1
+    second: {fileID: 2100000, guid: 229d77bccb0c2d74abf3c05788c9c8b7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _348s__2_
+    second: {fileID: 2100000, guid: b6b2485847b3a46428d55aa7e74f67c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _711
+    second: {fileID: 2100000, guid: eae0f73d0f55cef4d86de0a476dd0f21, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _7_eleven_logo_svg
+    second: {fileID: 2100000, guid: d67510eeb10947a4c8c4c2191b4b8e5a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _7_eleven_logo_svg_001
+    second: {fileID: 2100000, guid: 701ec7aeec989ba459c2380d90ae9c90, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: _7eleven_gulv
+    second: {fileID: 2100000, guid: efe8bf6a866dd49438c8e076c7be2da8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: floor_tiles_08
+    second: {fileID: 2100000, guid: 047de6283edf2ad458a88082a7c66edf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: madaffald_tekst_affaldsskilte_p
+    second: {fileID: 2100000, guid: 5c1f8dc45e4052640b640abf15d83b6f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: servicestation_7_eleven_hot_to_go1
+    second: {fileID: 2100000, guid: b3ca5171bc911ce44a75a6fd223d6f32, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: teaterv_4
+    second: {fileID: 2100000, guid: 923488d3a8433844f9e6ebd72b879119, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 1
+    materialSearch: 0
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 1
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 0
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 1
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 0
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

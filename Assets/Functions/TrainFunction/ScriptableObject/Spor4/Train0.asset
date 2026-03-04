@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c380a21140fbea146aa5d13726950b0a, type: 3}
+  m_Name: Train0
+  m_EditorClassIdentifier: 
+  trainID: 0
+  track: 4
+  trainName: Klampenborg
+  trainLineSprite: {fileID: 21300000, guid: 780673fb593b56f4e82e2951aac6d1ba, type: 3}
+  trainPrefab: {fileID: 2919794769352608387, guid: aefe2cb15ec016a488c722de5ee0b0e9,
+    type: 3}
+  spawnPosition: {x: -300, y: -7.112985, z: -2.94}
+  stations:
+  - 'Frederikssund '
+  - Vinge
+  - "\xD8lstykke"
+  - Egedal
+  - "Stenl\xF8se"
+  - "Veks\xF8"
+  - Kildedal
+  - "M\xE5l\xF8v"
+  - Ballerup
+  - Malmparken
+  - Skovlunde
+  - Herlev
+  - Husum
+  - Islev
+  - Jyllingevej
+  - "Vanl\xF8se"
+  - Flintholm
+  - Peter Bangs Vej
+  - Langgade
+  - Valby
+  - Carlsberg
+  - "Dybb\xF8lsbro"
+  - "K\xF8benhavn H"
+  - Vesterport
+  - "N\xF8rreport"
+  - "\xD8sterport"
+  - Nordhavn
+  - "Svanem\xF8llen"
+  - Hellerup
+  - Charlottenlund
+  - Ordrup
+  - Klampenborg
+  boardingDestination: {fileID: 7251177582388005855, guid: 00521ec1661277b46a6e57ae9b7c8894,
+    type: 3}
+  departingDestination: {fileID: 2836287522099167934, guid: b45c0a7c71eccf14d962e0a095c9e4ef,
+    type: 3}
+  destinations:
+  - {fileID: 6356854228368014156, guid: c45984e486016fb4ea8134e44bc18d23, type: 3}
+  - {fileID: 1045780351151857434, guid: b47e035b2783155409dbd9feb77ea65c, type: 3}
+  - {fileID: 1051639286548039558, guid: 53004048d2b82924aae5be9753d8d57e, type: 3}
+  - {fileID: 7670362035906754095, guid: 9cd6d2be18077d94d95c2bd7c444c313, type: 3}
+  - {fileID: 7918446299819808085, guid: 9deadc27f319e0f46963b830d82116ff, type: 3}
+  - {fileID: 4020210154812076751, guid: 0c39c2dec1a223d4d9fbeb386f572be1, type: 3}
+  - {fileID: 6951452408526775281, guid: 4fe7c0b856af5674f9373c4819e6cee6, type: 3}

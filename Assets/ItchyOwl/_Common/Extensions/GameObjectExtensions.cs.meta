@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: c5c5796743e1dc34ea6b7b45f82c2c1b
+timeCreated: 1517213372
+licenseType: Store
+MonoImporter:
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 114351
+  packageName: Ragdoll Copier
+  packageVersion: 1.1
+  assetPath: Assets/ItchyOwl/_Common/Extensions/GameObjectExtensions.cs
+  uploadId: 290199

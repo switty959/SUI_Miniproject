@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89b84f7568eb22541872de2a962e2f8a, type: 3}
+  m_Name: SaveData
+  m_EditorClassIdentifier: 
+  trainDataEntered: {fileID: 0}
+  trainObjectEntered: {fileID: 0}
+  spawnEntranceNumber: 0
+  currentQuest:
+    questName: 
+    questDescription: 
+    stationName: 
+    exitOnStation: 
+    trainID: 0
+    trainTrack: 0
+  subTasksCompleted: 0
+  position: {x: 0, y: 0, z: 0}
+  completedCorrectTrack: 0
+  completedCheckIn: 0
+  completedCorrectTrain: 0
+  completedWatchScreen: 0
+  NPCEnabled: 0
+  soundEnabled: 0
