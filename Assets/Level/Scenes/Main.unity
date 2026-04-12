@@ -714486,10 +714486,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 84cab993b8b751e458dc613bfe9e80f6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DifficultyAdjuster
-  maxNumberOfNpcs: 0
+  skyboxMaterials:
+  - {fileID: 2100000, guid: 39d27e80110a983468075fd1868610d7, type: 2}
+  - {fileID: 2100000, guid: 0d5771081eb9abb43b1792b52260d914, type: 2}
+  - {fileID: 2100000, guid: aed657681c6812845bb7736c343b5e9b, type: 2}
+  - {fileID: 2100000, guid: d3823126980dd98479f7761e6d47338a, type: 2}
+  minDelayMinutes: 1
+  maxDelayMinutes: 29
   numberOfNpcs:
     min: 0
     max: 0
+  npcDensity: 3
   npcHolder: {fileID: 375374409}
   isNPCEnabled: 0
   isTrainCondutorEnabled: 0
