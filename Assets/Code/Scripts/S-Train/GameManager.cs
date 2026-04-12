@@ -263,11 +263,7 @@ public class GameManager : MonoBehaviour
         hasCheckedIn = false;
         /*difficultyAdjuster.activateNPCs(); // Activate NPCs based on the difficulty settings*/
         DifficultyAdjuster difficultyAdjuster = FindObjectOfType<DifficultyAdjuster>();
-        difficultyAdjuster.activateNPCs(); 
-        difficultyAdjuster.activateTrainConductor();
-        difficultyAdjuster.activateDelays();
-        difficultyAdjuster.adjustTimeOfDay();
-        difficultyAdjuster.adjustAmbientSound();
+        difficultyAdjuster.AdjustDifficulty();
          
         if(QuestManager.instance.currentQuest != null) // If the player has a quest, set it to null
         {
