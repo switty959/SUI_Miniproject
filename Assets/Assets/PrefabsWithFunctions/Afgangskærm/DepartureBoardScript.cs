@@ -24,6 +24,17 @@ public class DepartureBoardScript : MonoBehaviour
     
 
     public bool firstSpawn;
+
+    private float GetDelaySeconds()
+    {
+        // If difficulty has not been applied yet, default to no delay.
+        return DifficultyAdjuster.DelaysEnabled ? DifficultyAdjuster.CurrentDelaySeconds : 0f;
+    }
+
+    private int GetDelayMinutes()
+    {
+        return DifficultyAdjuster.DelaysEnabled ? DifficultyAdjuster.CurrentDelayMinutes : 0;
+    }
    
 
     void Start()
@@ -69,6 +80,9 @@ public class DepartureBoardScript : MonoBehaviour
 
     void UpdateDepartureDisplay()
     {
+        float delaySeconds = GetDelaySeconds();
+        int delayMinutes = GetDelayMinutes();
+
         for (int i = 0; i < TrainManager.instance.trainDataList.Count; i++)  
         {
             int departureIndex = currentDepartureIndices[i]; // Get the departure index for this departure display element.
@@ -82,7 +96,8 @@ public class DepartureBoardScript : MonoBehaviour
 
 
             // Set the time remaining text.
-            float timeRemaining = i * changeInterval - timer;
+            // Apply the same delay used by spawn logic so UI and train timing stay aligned.
+            float timeRemaining = i * changeInterval + delaySeconds - timer;
 
             if (timeRemaining < 60f)
             {
@@ -95,6 +110,12 @@ public class DepartureBoardScript : MonoBehaviour
                 int minutes = Mathf.FloorToInt(timeRemaining / 60);
                 timeRemainingTextList[i].text = $"{minutes}min.";
             }
+
+            // Mark the top departure as delayed for better readability.
+            if (i == 0 && delayMinutes > 0)
+            {
+                timeRemainingTextList[i].text += $" (+{delayMinutes})";
+            }
         }
     }
 
@@ -103,7 +124,12 @@ public class DepartureBoardScript : MonoBehaviour
     {
         timer += 1f;
 
-        if (timer >= changeInterval)
+        // Keep board countdown updated every second.
+        UpdateDepartureDisplay();
+
+        float effectiveInterval = changeInterval + GetDelaySeconds();
+
+        if (timer >= effectiveInterval)
         {
             timer = 0f;
 

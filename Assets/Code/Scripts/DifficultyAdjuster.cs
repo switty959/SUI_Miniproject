@@ -10,13 +10,20 @@ public struct Range
 
 public class DifficultyAdjuster : MonoBehaviour
 {
+    // Global delay state read by other systems (e.g., departure board/spawn timing).
+    public static bool DelaysEnabled { get; private set; }
+    public static int CurrentDelayMinutes { get; private set; }
+    public static float CurrentDelaySeconds => CurrentDelayMinutes * 60f;
+
     [SerializeField] private Material[] skyboxMaterials =  new Material[4]; // Array to hold different skybox materials for different times of day
+    [SerializeField, Range(1, 29)] private int minDelayMinutes = 1;
+    [SerializeField, Range(1, 29)] private int maxDelayMinutes = 29;
     public Range numberOfNpcs;
     public int npcDensity = 3; // from 1 to 10, where 1 means no NPCs and 10 means maximum NPC density
     public GameObject npcHolder;
     public bool isNPCEnabled,isTrainCondutorEnabled,isDelaysEnabled = true;
     public int timeOfDay = 3; // 1 = Random, 2 = Morning, 3 = Day, 4 = Evening/night
-    public int ambientSoundLevel = 3; // 1 = Random, 2 = Low, 3 = Medium, 4 = High
+    public int ambientSoundLevel = 3; // 1 to 10, where 1 is the quietest ambience and 10 is the loudest
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     
@@ -72,11 +79,26 @@ public class DifficultyAdjuster : MonoBehaviour
     }
     void activateDelays()
     {
-        if (isDelaysEnabled)
+        if (!isDelaysEnabled)
         {
-            // this should add a delay mechanic to the game, such as increasing the time it takes for 
-            // certain actions to complete or introducing random events that cause delays.
+            DelaysEnabled = false;
+            CurrentDelayMinutes = 0;
+            return;
         }
+
+        DelaysEnabled = true;
+
+        int safeMin = Mathf.Clamp(minDelayMinutes, 1, 29);
+        int safeMax = Mathf.Clamp(maxDelayMinutes, 1, 29);
+        if (safeMin > safeMax)
+        {
+            int temp = safeMin;
+            safeMin = safeMax;
+            safeMax = temp;
+        }
+
+        // Pick one delay window for this difficulty session.
+        CurrentDelayMinutes = Random.Range(safeMin, safeMax + 1);
     }
     void adjustTimeOfDay()
     {
@@ -109,8 +131,20 @@ public class DifficultyAdjuster : MonoBehaviour
     }
     void adjustAmbientSound()
     {
-        // Adjust the ambient sound level based on the ambientSoundLevel variable
-        // This could involve changing the volume of background music, sound effects, and other audio elements to create a more immersive experience.
+        if (AudioManager.instance == null || AudioManager.instance.allAroundAudioSource == null)
+        {
+            Debug.LogWarning("AudioManager or allAroundAudioSource is missing. Cannot adjust ambient sound.");
+            return;
+        }
+
+        const float minAmbientVolume = 0.20f;
+        const float maxAmbientVolume = 0.75f;
+
+        int clampedLevel = Mathf.Clamp(ambientSoundLevel, 1, 10);
+        float normalizedLevel = (clampedLevel - 1) / 9f;
+        float targetVolume = Mathf.Lerp(minAmbientVolume, maxAmbientVolume, normalizedLevel);
+
+        AudioManager.instance.allAroundAudioSource.volume = targetVolume;
     }
     public void AdjustDifficulty()
     {
@@ -119,5 +153,53 @@ public class DifficultyAdjuster : MonoBehaviour
         activateDelays();
         adjustTimeOfDay();
         adjustAmbientSound();
+    }
+
+    public void SetNpcDensity(int level)
+    {
+        npcDensity = Mathf.Clamp(level, 1, 10);
+    }
+
+    public void SetAmbientSoundLevel(int level)
+    {
+        ambientSoundLevel = Mathf.Clamp(level, 1, 10);
+    }
+
+    public void SetTimeOfDayValue(int value)
+    {
+        timeOfDay = Mathf.Clamp(value, 1, 5);
+    }
+
+    public void SetDelayEnabled(bool enabled)
+    {
+        isDelaysEnabled = enabled;
+    }
+
+    public void SetDelayRangeMinutes(int minMinutes, int maxMinutes)
+    {
+        int safeMin = Mathf.Clamp(minMinutes, 1, 29);
+        int safeMax = Mathf.Clamp(maxMinutes, 1, 29);
+
+        if (safeMin > safeMax)
+        {
+            int temp = safeMin;
+            safeMin = safeMax;
+            safeMax = temp;
+        }
+
+        minDelayMinutes = safeMin;
+        maxDelayMinutes = safeMax;
+    }
+
+    public void SetDelayRangeFromDifficultyLevel(int level)
+    {
+        int clampedLevel = Mathf.Clamp(level, 1, 10);
+        float t = (clampedLevel - 1) / 9f;
+
+        // Lower levels produce smaller delays, higher levels widen and shift the delay range upward.
+        int computedMax = Mathf.RoundToInt(Mathf.Lerp(5f, 29f, t));
+        int computedMin = Mathf.RoundToInt(Mathf.Lerp(1f, 20f, t));
+
+        SetDelayRangeMinutes(computedMin, computedMax);
     }
 }
