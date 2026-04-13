@@ -83,9 +83,6 @@ public class ButtonClick : MonoBehaviour
                 // animator.SetTrigger("ChangeColorTrigger");
                
                 GameManager.instance.StartGame();
-                
-
-
                 break;
 
            case 4:
