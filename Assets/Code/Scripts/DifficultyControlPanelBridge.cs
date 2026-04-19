@@ -66,9 +66,36 @@ public class DifficultyControlPanelBridge : MonoBehaviour
 
     public void SetTimeOfDay(int value)
     {
-        if (!TryGetAdjuster()) return;
+        if (!TryGetAdjuster())
+        {
+            Debug.LogWarning($"DifficultyControlPanelBridge.SetTimeOfDay({value}) ignored because no DifficultyAdjuster was found.", this);
+            return;
+        }
+
+        Debug.Log($"DifficultyControlPanelBridge.SetTimeOfDay called with value {value}.", this);
         difficultyAdjuster.SetTimeOfDayValue(value);
         ApplyIfEnabled();
+    }
+
+    // No-arg wrappers are safer for UnityEvent<HVRPhysicsButton> static bindings.
+    public void SetTimeOfDayRandom()
+    {
+        SetTimeOfDay(1);
+    }
+
+    public void SetTimeOfDayMorning()
+    {
+        SetTimeOfDay(2);
+    }
+
+    public void SetTimeOfDayDay()
+    {
+        SetTimeOfDay(3);
+    }
+
+    public void SetTimeOfDayEvening()
+    {
+        SetTimeOfDay(5);
     }
 
     public void IncreaseNpcDensity()

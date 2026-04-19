@@ -148,6 +148,7 @@ public class DifficultyAdjuster : MonoBehaviour
     }
     public void AdjustDifficulty()
     {
+        Debug.Log($"AdjustDifficulty applying: timeOfDay={timeOfDay}, npcDensity={npcDensity}, ambientSoundLevel={ambientSoundLevel}, delaysEnabled={isDelaysEnabled}, delayRange={minDelayMinutes}-{maxDelayMinutes}", this);
         activateNPCs();
         activateTrainConductor();
         activateDelays();
@@ -168,6 +169,7 @@ public class DifficultyAdjuster : MonoBehaviour
     public void SetTimeOfDayValue(int value)
     {
         timeOfDay = Mathf.Clamp(value, 1, 5);
+        Debug.Log($"DifficultyAdjuster timeOfDay set to {timeOfDay} (input {value}).", this);
     }
 
     public void SetDelayEnabled(bool enabled)
