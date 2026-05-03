@@ -264,6 +264,7 @@ public class GameManager : MonoBehaviour
         /*difficultyAdjuster.activateNPCs(); // Activate NPCs based on the difficulty settings*/
         DifficultyAdjuster difficultyAdjuster = FindObjectOfType<DifficultyAdjuster>();
         difficultyAdjuster.AdjustDifficulty();
+        difficultyAdjuster.LaunchSimulation();
          
         if(QuestManager.instance.currentQuest != null) // If the player has a quest, set it to null
         {

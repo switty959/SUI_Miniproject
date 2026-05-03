@@ -14,6 +14,11 @@ public class EnterTrain : MonoBehaviour
     
     [SerializeField] private LayerMask playerLayer;
     public GameData saveData;
+
+    [Tooltip("Optional: assign the conductor to trigger when the player boards the correct train.")]
+    public ConductorBehaviour conductor;
+    [Tooltip("Spawn points inside THIS train where the conductor can appear.")]
+    public List<Transform> conductorSpawnPoints;
     void Start()
     {
         trainData = parent.GetComponent<TrainMover>().trainData;
@@ -40,10 +45,18 @@ public class EnterTrain : MonoBehaviour
 
                 saveData.subTasksCompleted = QuestManager.instance.subTaskCompleted;
 
-                //GameManager.instance.playerObject.transform.position = spawnEntrance.position;
-
                 saveData.position = other.transform.position;
                 saveData.spawnEntranceNumber = spawnEntranceNumber;
+
+                if (conductor != null)
+                {
+                    Debug.Log($"[EnterTrain] Triggering conductor with {conductorSpawnPoints.Count} spawn points.");
+                    conductor.TriggerConductor(conductorSpawnPoints);
+                }
+                else
+                {
+                    Debug.LogWarning("[EnterTrain] Conductor is not assigned in the Inspector!");
+                }
             }
             else
             {
